@@ -1,0 +1,58 @@
+/* DataTable.css */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #e5e7eb; /* border-gray-200 */
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.5rem; /* p-2 */
+  border: 1px solid #e5e7eb;
+}
+
+.data-table th {
+  cursor: pointer;
+}
+
+.data-table tbody tr:hover {
+  background-color: #f9fafb; /* hover:bg-gray-50 */
+}
+
+.data-table-empty,
+.data-table-loading {
+  padding: 1rem; /* p-4 */
+  text-align: center;
+}
+
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.data-table th {
+  background-color: #f4f4f4;
+  cursor: pointer;
+  text-align: left;
+}
+
+.data-table th.sortable:hover {
+  background-color: #e0e0e0;
+}
+
+.data-table-loading,
+.data-table-empty {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #555;
+}

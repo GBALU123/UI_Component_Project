@@ -1,0 +1,98 @@
+/* Container */
+.inputfield-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+/* Label */
+.inputfield-label {
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+}
+
+/* Wrapper */
+.inputfield-wrapper {
+  position: relative;
+}
+
+/* Input Base */
+.inputfield-input {
+  width: 100%;
+  border-radius: 0.375rem; /* rounded-md */
+  transition: all 0.2s ease-in-out;
+  outline: none;
+}
+
+/* Sizes */
+.inputfield-input.sm {
+  padding: 0.25rem 0.5rem; /* px-2 py-1 */
+  font-size: 0.875rem;
+}
+.inputfield-input.md {
+  padding: 0.5rem 0.75rem; /* px-3 py-2 */
+  font-size: 1rem;
+}
+.inputfield-input.lg {
+  padding: 0.75rem 1rem; /* px-4 py-3 */
+  font-size: 1.125rem;
+}
+
+/* Variants */
+.inputfield-input.filled {
+  background-color: #f3f4f6; /* gray-100 */
+  border: 1px solid transparent;
+}
+.inputfield-input.filled:focus {
+  border-color: #3b82f6; /* blue-500 */
+}
+
+.inputfield-input.outlined {
+  border: 1px solid #d1d5db; /* gray-300 */
+}
+.inputfield-input.outlined:focus {
+  border-color: #3b82f6;
+}
+
+.inputfield-input.ghost {
+  border-bottom: 1px solid #d1d5db;
+  border-radius: 0;
+}
+.inputfield-input.ghost:focus {
+  border-bottom-color: #3b82f6;
+}
+
+/* Disabled */
+.inputfield-input.disabled {
+  background-color: #e5e7eb; /* gray-200 */
+  cursor: not-allowed;
+}
+
+/* Invalid */
+.inputfield-input.invalid {
+  border-color: #ef4444; /* red-500 */
+}
+
+/* Password toggle button */
+.inputfield-toggle {
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  font-size: 0.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #374151; /* gray-700 */
+}
+
+/* Helper & Error text */
+.inputfield-helper {
+  font-size: 0.75rem;
+  color: #6b7280; /* gray-500 */
+}
+
+.inputfield-error {
+  font-size: 0.75rem;
+  color: #ef4444; /* red-500 */
+}
